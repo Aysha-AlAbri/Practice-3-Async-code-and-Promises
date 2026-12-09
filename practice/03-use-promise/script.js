@@ -11,8 +11,13 @@
 
 function loadUser() {
   return new Promise((resolve) => {
-    setTimeout(() => resolve({ id: 1, name: "Aisha" }), 300);
+    resolve({ id: 1, name: "Aisha" });
   });
 }
+console.log("Loading...");
 
-// your code
+loadUser().then((user) => {
+  console.log("User: " + user.name);
+});
+
+
