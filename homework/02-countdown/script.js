@@ -14,3 +14,15 @@
 // Go!
 
 // your code
+console.log('3');
+setTimeout(() => {
+    console.log('2');
+
+    setTimeout(() => {
+        console.log('1');
+
+        setTimeout(() => {
+            console.log('Go!');
+        }, 100);
+    }, 100);
+}, 100);
